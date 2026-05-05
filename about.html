@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me - Portfolio</title>
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link rel="stylesheet" href="style.css">
+  <!-- <link rel="stylesheet" href="Script.js"> -->
+</head>
+
+<body>
+  <header class="header">
+
+    <a href="#" class="logo">Portfolio.</a>
+    <nav class="navbar">
+      <a href="index.html" style="--i:1;">Home</a>
+      <a href="about.html" style="--i:2;" class="active">About</a>
+      <a href="portfolio.html" style="--i:3;">Skills</a>
+      <a href="contact.html" style="--i:4;">Contact</a>
+    </nav>
+
+  </header>
+  
+  <div class="about-me">
+      <h1 class="h1_about">About Me</h1>
+      <div class="about-me-content">
+        <p class="p_about">Hi, I'm <strong>Zandile Sophy Mnizi</strong>, a dedicated IT professional with experience in both Data Engineering and Java Development. I am passionate about building efficient software solutions and working with data to generate meaningful insights. Through my Java Development internship, I gained hands-on experience in developing and integrating applications, including working with reporting tools, APIs, and data formats such as JSON. I have also developed a strong interest in data-related systems, including data processing and reporting solutions.
+With a solid foundation in Information Technology, I bring a strong combination of software development and data handling skills, along with problem-solving abilities that I apply across different technical environments. My journey in the tech industry has helped shape a well-rounded and practical approach to building effective solutions.</p>
+    
+      </div>
+
+      <h2 class="h2_about">Experience</h2>
+      <div class="experience">
+        <h3>Java Developer Intern - Wesbank (12 months)</h3>
+        <ul>
+            <li>Developed dynamic report templates using JasperReports.</li>
+            <li>Integrated JasperReports into Java applications using IntelliJ IDEA.</li>
+            <li>Tested and validated report functionality using Postman.</li>
+            <li>Utilized JSON data sources to ensure accurate and efficient report generation.</li>
+        </ul>
+          <h3>Data Engineering Intern – Capaciti (7 months)</h3>
+          <ul>
+              <li>Focused on data processing, cloud platforms, and ETL pipelines.</li>
+        </ul>
+          <h3>IT Technician (5 months)</h3>
+          <ul>
+              <li>Worked on hardware, software, and network troubleshooting.</li>
+              <li>Provided effective solutions for various IT issues.</li>
+          </ul>
+
+          <h3>Salesperson – Torque-IT (6 months)</h3>
+          <ul>
+              <li>Gained experience in CRM systems, TAS systems, and prospecting.</li>
+              <li>Enhanced my customer relations and sales strategies.</li>
+          </ul>
+          <h3>Teacher’s Assistant – Bonwankwe Primary School (8 months)</h3>
+          <ul>
+              <li>Developed strong communication and problem-solving skills through teaching Life Skills to Grade 4 learners and EMS to Grade 7 learners.</li>
+              <li>Fostered a collaborative and supportive learning environment that encouraged student participation and engagement in the classroom.</li>
+          </ul>
+          
+      </div>
+  </div>
+  <script>
+    function toggleText() {
+        var hiddenText = document.querySelector('.hidden-text');
+        var btn = document.querySelector('.read-more-btn');
+
+        if (hiddenText.style.display === "none" || hiddenText.style.display === "") {
+            hiddenText.style.display = "block";
+            btn.textContent = "Read less";
+        } else {
+            hiddenText.style.display = "none";
+            btn.textContent = "Read more";
+        }
+    }
+</script>
+</body>
+
+</html>
